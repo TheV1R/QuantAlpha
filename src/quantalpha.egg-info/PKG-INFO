@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: quantalpha
+Version: 0.1.0
+Summary: A research-first platform for cross-sectional alpha factor discovery and evaluation.
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: numpy
+Requires-Dist: pandas
+Requires-Dist: scipy
+Requires-Dist: pyarrow
+Requires-Dist: pyyaml
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
